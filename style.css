@@ -19,7 +19,7 @@ main {
     flex: 1;
     overflow-y: auto;
     margin-top: 64px;
-    padding-bottom: 100px;
+    padding-bottom: 60px;
     scroll-behavior: smooth;
 }
 
@@ -33,7 +33,7 @@ main {
     top: 0;
     left: 0;
     width: 100%;
-    height: 64px; /* ↓ menor que 80px */
+    height: 64px;
     z-index: 999;
 
     background: rgba(7, 10, 18, 0.55);
@@ -46,7 +46,7 @@ main {
 }
 
 .nav-logo {
-    font-size: 1rem; /* ↓ menor e mais elegante */
+    font-size: 1rem;
     font-weight: 600;
     letter-spacing: -0.01em;
     color: rgba(255,255,255,0.9);
@@ -54,13 +54,13 @@ main {
 
 .navbar {
     display: flex;
-    gap: 22px; /* ↓ mais compacto */
+    gap: 22px;
 }
 
 .navbar a {
     text-decoration: none;
     color: rgba(255,255,255,0.65);
-    font-weight: 400; /* ↓ menos “pesado” */
+    font-weight: 400;
     font-size: 0.92rem;
     transition: 0.25s ease;
 }
@@ -156,6 +156,13 @@ main {
     font-weight: 700;
 }
 
+.hero-content h2 {
+    font-size: 2rem;
+    line-height: 1.3;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
 .hero-content p {
     font-size: 1.1rem;
     line-height: 1.8;
@@ -173,37 +180,36 @@ main {
 .btn {
     text-decoration: none;
     padding: 15px 32px;
-    border-radius: 12px;
-    font-weight: 600;
-    transition: 0.3s ease;
+    border-radius: 999px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
 }
 
 /* BOTÕES PREMIUM HOVER MELHORADO */
 .btn:hover {
-    transform: translateY(-3px);
+    transform: translateY(-2px);
     filter: brightness(1.05);
 }
 
 /* PRIMARY */
 .primary {
-    background: #25D366;
+    background: #1DB954;
     color: white;
+    box-shadow: none;
 }
 
 .primary:hover {
-    box-shadow: 0 0 25px rgba(37,211,102,0.35);
+    box-shadow: 0 10px 30px rgba(29,185,84,0.15);
 }
 
 /* INSTAGRAM */
 .instagram {
-    background: linear-gradient(
-        135deg,
-        #7638FA,
-        #D300C5,
-        #FF0069,
-        #FF7A00,
-        #FFD600
-    );
+    background: linear-gradient(135deg,
+        #833AB4,
+        #C13584,
+        #E1306C);
     color: white;
 }
 
@@ -213,7 +219,7 @@ main {
 
 /* SECTION */
 .section {
-    padding: 120px 20px;
+    padding: 100px 20px;
 }
 
 .section-column {
@@ -222,14 +228,17 @@ main {
 }
 
 .section h2 {
-    font-size: 2.5rem;
+    font-size: 2.2rem;
     margin-bottom: 25px;
 }
 
 .section-text {
     max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
     line-height: 1.8;
-    color: #cfcfcf;
+    color: rgba(255,255,255,0.72);
+    font-size: 1.05rem;
 }
 
 /* SERVICES */
@@ -237,23 +246,22 @@ main {
     width: 100%;
     margin-top: 60px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 30px;
 }
 
 .service-card {
     padding: 40px 30px;
     border-radius: 20px;
-    background: rgba(255,255,255,0.03);
+    background: rgba(255,255,255,0.02);
     border: 1px solid rgba(255,255,255,0.06);
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
     transition: 0.3s ease;
 }
 
 .service-card:hover {
-    transform: translateY(-6px);
-    border-color: rgba(0,191,255,0.3);
-    box-shadow: 0 0 25px rgba(0,191,255,0.08);
+    transform: translateY(-4px);
+    border-color: rgba(255,255,255,0.12);
 }
 
 .service-card h3 {
@@ -274,26 +282,24 @@ main {
     width: 100%;
     margin-top: 60px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
 }
 
 .portfolio-card {
-    background: rgba(255,255,255,0.03);
+    background: rgba(255,255,255,0.02);
     border: 1px solid rgba(255,255,255,0.06);
     border-radius: 18px;
     overflow: hidden;
     transition: 0.3s ease;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
 }
 
 .portfolio-card:hover {
-    transform: translateY(-6px);
-    border-color: rgba(0,191,255,0.35);
-    box-shadow: 0 0 30px rgba(0,191,255,0.12);
+    transform: translateY(-4px);
+    border-color: rgba(255,255,255,0.12);
 }
 
-/* 🔥 efeito premium de imagem */
 .portfolio-image {
     overflow: hidden;
 }
@@ -303,12 +309,12 @@ main {
     height: 200px;
     object-fit: cover;
     display: block;
-    transition: 0.4s ease;
+    filter: saturate(0.95) contrast(1.05);
+    transition: all 0.4s ease;
 }
 
-/* zoom leve no hover */
 .portfolio-card:hover img {
-    transform: scale(1.05);
+    transform: scale(1.03);
 }
 
 .portfolio-info {
@@ -330,7 +336,6 @@ main {
     margin-top: 12px;
 }
 
-/* link leve estilo Apple */
 .portfolio-link {
     font-size: 0.92rem;
     color: rgba(255,255,255,0.75);
@@ -384,45 +389,48 @@ main {
 /* ========================= */
 
 .footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
+    position: relative;
     width: 100%;
-    height: 44px; /* ↓ bem mais leve */
+    padding: 25px 20px;
+    margin-top: 60px;
     
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: 6px;
 
-    background: rgba(7, 10, 18, 0.5);
+    background: rgba(10,10,15,0.7);
     backdrop-filter: blur(18px);
     
     border-top: 1px solid rgba(255,255,255,0.05);
 
-    font-size: 0.8rem;
-    color: rgba(255,255,255,0.45);
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
 
-    z-index: 999;
+    z-index: 1;
 }
 
-/* CTA FLUTUANTE (VENDA AUTOMÁTICA) */
-.floating-cta {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #25D366;
-    color: white;
-    padding: 14px 18px;
-    border-radius: 50px;
-    text-decoration: none;
-    font-weight: 600;
-    z-index: 9999;
-    box-shadow: 0 0 25px rgba(0,0,0,0.3);
-    transition: 0.3s;
+.footer p {
+    margin: 0;
+    text-align: center;
 }
 
-.floating-cta:hover {
-    transform: translateY(-3px);
+/* ========================= */
+/* PLAYER DE ÁUDIO            */
+/* ========================= */
+
+audio {
+    height: 32px;
+    width: 140px;
+    filter: invert(85%);
+    opacity: 0.75;
+    transition: opacity 0.2s ease;
+}
+
+audio:hover {
+    opacity: 1;
 }
 
 /* ========================= */
@@ -431,17 +439,16 @@ main {
 
 @media (max-width: 900px) {
 
-    /* base */
     body {
         overflow-y: auto;
     }
 
     main {
         overflow: visible;
-        margin-top: 56px; /* ajustado para header menor */
+        margin-top: 56px;
+        padding-bottom: 40px;
     }
 
-    /* HEADER (corrige Apple mobile) */
     .topbar {
         height: 56px;
         backdrop-filter: blur(16px);
@@ -459,7 +466,11 @@ main {
         display: none;
     }
 
-    /* HERO */
+    /* Esconde o player de áudio em telas pequenas */
+    audio {
+        display: none;
+    }
+
     .hero {
         padding: 60px 18px;
         min-height: auto;
@@ -475,6 +486,10 @@ main {
     .hero-content h1 {
         font-size: 2rem;
         line-height: 1.2;
+    }
+
+    .hero-content h2 {
+        font-size: 1.5rem;
     }
 
     .hero-content p {
@@ -493,14 +508,12 @@ main {
         font-size: 0.95rem;
     }
 
-    /* LOGO */
     .logo {
         max-width: 260px;
     }
 
-    /* SEÇÕES */
     .section {
-        padding: 70px 18px;
+        padding: 60px 18px;
     }
 
     .section h2 {
@@ -512,7 +525,6 @@ main {
         line-height: 1.6;
     }
 
-    /* SERVIÇOS */
     .services-grid {
         grid-template-columns: 1fr;
         gap: 18px;
@@ -523,7 +535,6 @@ main {
         padding: 28px 22px;
     }
 
-    /* PORTFÓLIO */
     .portfolio-grid {
         grid-template-columns: 1fr;
         gap: 18px;
@@ -546,21 +557,9 @@ main {
         font-size: 0.9rem;
     }
 
-    /* FOOTER */
     .footer {
-        position: relative;
-        height: 44px;
-        font-size: 0.75rem;
-        text-align: center;
-        padding: 0 10px;
-    }
-
-    /* CTA FLUTUANTE (evita poluir mobile) */
-    .floating-cta {
-        bottom: 14px;
-        right: 14px;
-        padding: 12px 14px;
-        font-size: 0.85rem;
+        padding: 20px 15px;
+        font-size: 0.8rem;
     }
 }
 
@@ -572,6 +571,10 @@ main {
 
     .hero-content h1 {
         font-size: 1.7rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.3rem;
     }
 
     .hero-content p {
@@ -598,6 +601,49 @@ main {
     }
 }
 
+/* ========================= */
+/* AJUSTES PARA TELAS GRANDES */
+/* ========================= */
+
+@media (min-width: 1400px) {
+    
+    .container {
+        max-width: 1920px;
+    }
+
+    .hero {
+        min-height: 85vh;
+        padding: 60px 40px;
+    }
+
+    .hero-content h2 {
+        font-size: 2.4rem;
+    }
+
+    .section {
+        padding: 120px 70px;
+    }
+
+    .section h2 {
+        font-size: 2.4rem;
+    }
+
+    .section-text {
+        max-width: 900px;
+        font-size: 1.1rem;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px;
+    }
+}
+
 @keyframes floatLogo {
     0% {
         transform: translateY(0px);
@@ -608,106 +654,4 @@ main {
     100% {
         transform: translateY(0px);
     }
-}
-    
-/* ========================= */
-/* APPLE MINIMAL PREMIUM UX  */
-/* ========================= */
-
-body {
-    background: #070A12;
-    color: #ffffff;
-}
-
-/* suaviza contraste geral */
-.section-text {
-    color: rgba(255,255,255,0.72);
-}
-
-/* HERO mais “clean” */
-.hero {
-    background: radial-gradient(circle at top,
-        rgba(120, 120, 255, 0.08),
-        transparent 40%),
-        #070A12;
-}
-
-/* tipografia mais leve e premium */
-h1, h2, h3 {
-    letter-spacing: -0.02em;
-}
-
-/* BOTÕES estilo Apple */
-.btn {
-    border-radius: 999px;
-    font-weight: 500;
-    padding: 14px 28px;
-    transition: all 0.25s ease;
-    position: relative;
-    overflow: hidden;
-}
-
-/* hover suave, sem “grito” */
-.btn:hover {
-    transform: translateY(-2px);
-}
-
-/* primary mais sofisticado */
-.primary {
-    background: #1DB954;
-    box-shadow: none;
-}
-
-.primary:hover {
-    box-shadow: 0 10px 30px rgba(29,185,84,0.15);
-}
-
-/* instagram menos “neon exagerado” */
-.instagram {
-    background: linear-gradient(135deg,
-        #833AB4,
-        #C13584,
-        #E1306C);
-}
-
-/* CARDS estilo Apple */
-.service-card,
-.portfolio-card {
-    background: rgba(255,255,255,0.02);
-    border: 1px solid rgba(255,255,255,0.06);
-    backdrop-filter: blur(20px);
-}
-
-/* hover quase imperceptível (premium feel) */
-.service-card:hover,
-.portfolio-card:hover {
-    transform: translateY(-4px);
-    border-color: rgba(255,255,255,0.12);
-}
-
-/* imagens mais “soft” */
-.portfolio-image img {
-    filter: saturate(0.95) contrast(1.05);
-    transition: all 0.4s ease;
-}
-
-.portfolio-card:hover img {
-    transform: scale(1.03);
-}
-
-/* NAV mais Apple */
-.navbar a {
-    color: rgba(255,255,255,0.75);
-    font-size: 0.95rem;
-}
-
-.navbar a:hover {
-    color: #ffffff;
-}
-
-/* footer ultra discreto */
-.footer {
-    background: rgba(10,10,15,0.7);
-    border-top: 1px solid rgba(255,255,255,0.05);
-    color: rgba(255,255,255,0.5);
 }

@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Prisma Digital | Soluções Digitais para Empresas</title>
+    <title>Prisma Digital | Criação de Sites e Identidade Visual - Rio de Janeiro</title>
 
     <meta name="description"
         content="Criação de sites e identidade visual com foco em posicionamento e conversão.">
@@ -40,6 +40,13 @@
                 <a href="#contato">Contato</a>
             </nav>
 
+            <!-- Áudio com controles visíveis -->
+        <audio controls preload="metadata">
+        <source src="audio.mp3" type="audio/mpeg">
+        audio de fundo.
+
+        </audio>
+
         </div>
 
     </header>
@@ -72,12 +79,12 @@
 
                 <div class="hero-buttons">
 
-                    <a href="#portfolio" class="btn primary">
+                    <a href="#portfolio" class="btn instagram">
                         Ver projetos
                     </a>
 
                     <a href="https://wa.me/5521976430880?text=Olá, gostaria de um orçamento"
-                        class="btn instagram"
+                        class="btn primary"
                         target="_blank">
                         Falar no WhatsApp
                     </a>
@@ -294,17 +301,22 @@
     <footer class="footer">
 
         <p>© 2026 Prisma Digital — Todos os direitos reservados.</p>
+        <p>Rio de Janeiro — RJ</p>
+        <p>contato@prismadigitalrj.com.br · comercial@prismadigitalrj.com.br</p>
 
     </footer>
-
-    <!-- CTA FIXO -->
-    <a href="https://wa.me/5521976430880?text=Olá, gostaria de um orçamento"
-        target="_blank"
-        class="floating-cta">
-
-        💬 Falar no WhatsApp
-
-    </a>
+   <script>
+// Toca áudio automaticamente após o primeiro clique do usuário
+document.addEventListener('click', function iniciarAudio() {
+    const audio = document.querySelector('audio');
+    if (audio) {
+        audio.volume = 0.3; // ← volume baixo para não assustar
+        audio.play().catch(e => console.log('Áudio bloqueado:', e));
+    }
+    // Remove o evento depois de usar 1x
+    document.removeEventListener('click', iniciarAudio);
+}, { once: false });
+</script>
 
     <!-- LIGHTBOX -->
     <div class="lightbox" id="lightbox">
